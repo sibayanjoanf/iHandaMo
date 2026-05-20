@@ -1,0 +1,61 @@
+<resources>
+    <style name="Theme.IHandaMo" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/red_primary</item>
+        <item name="colorPrimaryVariant">@color/red_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/red_primary</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/red_dark</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- Toolbar style -->
+    <style name="iHandaMo.Toolbar" parent="Widget.AppCompat.Toolbar">
+        <item name="android:background">@color/red_primary</item>
+        <item name="titleTextColor">@color/white</item>
+    </style>
+
+    <!-- Card style -->
+    <style name="iHandaMo.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+
+    <!-- Primary button -->
+    <style name="iHandaMo.Button" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/red_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- Outlined button -->
+    <style name="iHandaMo.Button.Outlined" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/red_primary</item>
+        <item name="android:textColor">@color/red_primary</item>
+        <item name="android:textSize">16sp</item>
+        <item name="cornerRadius">8dp</item>
+    </style>
+
+    <!-- FAB style -->
+    <style name="iHandaMo.FAB" parent="Widget.MaterialComponents.FloatingActionButton">
+        <item name="backgroundTint">@color/red_primary</item>
+        <item name="tint">@color/white</item>
+    </style>
+
+    <!-- Floating Bottom Nav style -->
+    <style name="iHandaMo.FloatingBottomNav" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="itemBackground">@drawable/nav_item_ripple</item>
+        <item name="itemHorizontalTranslationEnabled">false</item>
+    </style>
+
+    <!-- Numpad style -->
+    <style name="NumpadButton" parent="Widget.MaterialComponents.Button.TextButton">
+        <item name="android:layout_width">80dp</item>
+        <item name="android:layout_height">80dp</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="cornerRadius">40dp</item>
+    </style>
+</resources>

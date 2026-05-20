@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/familyFragment"
+        android:icon="@drawable/ic_family"
+        android:title="@string/nav_family" />
+
+    <item
+        android:id="@+id/goBagFragment"
+        android:icon="@drawable/ic_gobag"
+        android:title="@string/nav_gobag" />
+
+    <item
+        android:id="@+id/emergencyFragment"
+        android:icon="@drawable/ic_emergency"
+        android:title="@string/nav_emergency" />
+
+</menu>

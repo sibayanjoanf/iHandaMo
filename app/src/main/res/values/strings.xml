@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">iHandaMo</string>
+    <string name="app_tagline">Handa ang pamilya, handa ang lahat.</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Welcome to iHandaMo</string>
+    <string name="onboarding_desc_1">Your guide to family preparedness during disasters.</string>
+    <string name="onboarding_title_2">Protect Your Family</string>
+    <string name="onboarding_desc_2">Record each family member\'s information and medical data.</string>
+    <string name="onboarding_title_3">Ready at All Times</string>
+    <string name="onboarding_desc_3">Check your go-bag, find evacuation centers, and dial emergency hotlines instantly.</string>
+    <string name="btn_get_started">Get Started</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_skip">Skip</string>
+
+    <!-- Registration -->
+    <string name="registration_title">Set Up Your Household</string>
+    <string name="hint_household_name">Household Name (e.g., Cruz Family)</string>
+    <string name="hint_street">House No. and Street</string>
+    <string name="hint_barangay">Barangay</string>
+    <string name="hint_municipality">City / Municipality</string>
+    <string name="hint_province">Province</string>
+    <string name="hint_head">Head of Household Name</string>
+    <string name="hint_contact">Primary Phone Number</string>
+    <string name="btn_next_pin">Next: Set Up PIN</string>
+
+    <!-- PIN -->
+    <string name="pin_setup_title">Set Up Your PIN</string>
+    <string name="pin_setup_desc">This PIN protects your family\'s personal information.</string>
+    <string name="pin_confirm_title">Confirm Your PIN</string>
+    <string name="pin_login_desc">Enter your 4-digit PIN to login.</string>
+    <string name="pin_error_mismatch">PINs do not match. Try again.</string>
+    <string name="pin_error_wrong">Incorrect PIN. %d attempts remaining.</string>
+    <string name="pin_locked">Locked. Try again in %d seconds.</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_greeting">Hello, %s!</string>
+    <string name="dashboard_gobag_status">Go-Bag: %d%% ready</string>
+    <string name="nav_family">Family</string>
+    <string name="nav_gobag">Go-Bag</string>
+    <string name="nav_emergency">Emergency</string>
+
+    <!-- Family -->
+    <string name="family_title">Family Members</string>
+    <string name="family_empty">No members added yet. Tap + to add one.</string>
+    <string name="btn_add_member">Add Member</string>
+    <string name="delete_member_confirm">Delete this member?</string>
+
+    <string name="btn_cancel">Cancel</string>
+
+    <!-- General -->
+    <string name="btn_save">Save</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_confirm">Confirm</string>
+    <string name="error_required">This field is required.</string>
+</resources>

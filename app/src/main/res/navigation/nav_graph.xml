@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.ihandamo.fragments.HomeFragment"
+        android:label="Home" />
+
+    <fragment
+        android:id="@+id/familyFragment"
+        android:name="com.ihandamo.fragments.family.FamilyFragment"
+        android:label="Pamilya" />
+
+    <fragment
+        android:id="@+id/memberFormFragment"
+        android:name="com.ihandamo.fragments.family.MemberFormFragment"
+        android:label="Miyembro">
+        <argument
+            android:name="memberId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/memberDetailFragment"
+        android:name="com.ihandamo.fragments.family.MemberDetailFragment"
+        android:label="Detalye">
+        <argument
+            android:name="memberId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/goBagFragment"
+        android:name="com.ihandamo.fragments.gobag.GoBagFragment"
+        android:label="Go-Bag" />
+
+    <fragment
+        android:id="@+id/emergencyFragment"
+        android:name="com.ihandamo.fragments.emergency.EmergencyEvacuationFragment"
+        android:label="Emergency" />
+
+</navigation>
